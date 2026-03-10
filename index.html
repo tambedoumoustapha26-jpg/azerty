@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NabyJus - Jus Naturels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🥭 JusRoyal</h1>
+            <p>Jus naturels & frais</p>
+        </div>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#commander">Commander</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Des jus naturels faits pour vous</h2>
+        <p>Commandez vos jus préférés et recevez-les chez vous</p>
+        <a href="#menu" class="btn">Voir le Menu</a>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Notre Menu</h2>
+        <div class="products-grid" id="productsGrid">
+            <!-- Les produits seront affichés ici -->
+        </div>
+    </section>
+
+    <section id="commander" class="order-section">
+        <h2>Passer une Commande</h2>
+        <div class="order-container">
+            <div class="cart">
+                <h3>Votre Panier</h3>
+                <div id="cartItems">
+                    <p class="empty-cart">Votre panier est vide</p>
+                </div>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="totalPrice">0 FCFA</span>
+                </div>
+            </div>
+
+            <form id="orderForm" class="order-form">
+                <h3>Informations de commande</h3>
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Téléphone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Adresse de livraison</label>
+                    <textarea id="address" name="address" rows="3" required></textarea>                  
+                </div>
+                <button type="submit" class="btn-submit">Confirmer la Commande</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contactez-nous</h2>
+        <p>📱 WhatsApp: +221 784257842</p>
+        <p>📧 Email: tambedoumoustapha26@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 NabyJus - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
